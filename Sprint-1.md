@@ -15,3 +15,7 @@
 ### Discrete Tasks
 
 * Link to Kanban Board: [here](https://github.com/users/jwells24/projects/3/views/1)
+
+### Reflections
+
+* [[Week 2 Reflection]]
