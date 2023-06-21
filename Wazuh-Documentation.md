@@ -1,0 +1,5 @@
+# Wazuh Documentation
+
+* [[Setup]]
+
+* [[Implementation]]
