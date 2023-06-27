@@ -3,3 +3,5 @@
 * [[Setup]]
 
 * [[Implementation]]
+
+* [[Configuration]]
