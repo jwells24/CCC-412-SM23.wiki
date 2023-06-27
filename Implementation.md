@@ -2,6 +2,8 @@
 
 * This documentation will cover the installation of the Wazuh indexer, dashboard, and server. It will also cover how to access your dashboard once it has been successfully setup, as well as add endpoints to Wazuh for monitoring.
 
+* Wazuh Default Pass: J9n9p9PI.p*nbUmQ8??PlbHUTTV4d.mh
+
 ## Installing the Wazuh Server
 
 1. Choose a box, in this case I am using Centos7, and ensure you are connected to the internt, have changed the hostname, and have changed the root password. Once this is done, we are ready to begin installing the Wazuh components. 
