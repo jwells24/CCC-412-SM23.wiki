@@ -4,7 +4,7 @@
 
 * [[Wazuh Documentation]] & Configuration
 
-* [[SNORT Documentation]]
+* [TheHive Documentation]]
 
 * [[Sprint 2]]
 
