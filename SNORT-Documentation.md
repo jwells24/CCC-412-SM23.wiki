@@ -1,4 +1,4 @@
-# SNORT Documentation
+# TheHive Documentation
 
 * [[Setup - SNORT]]
 
