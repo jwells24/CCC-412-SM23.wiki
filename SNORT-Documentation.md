@@ -1,5 +1,5 @@
 # SNORT Documentation
 
-* [[Setup]]
+* [[Setup - SNORT]]
 
 * [[Implementation]]
