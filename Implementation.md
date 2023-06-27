@@ -16,9 +16,21 @@
 
 5. Once these steps are completed, you are now ready to access the dashboard from another computer and begin adding endpoints to Wazuh.
 
-## Accessing the Dashboard
+## Accessing the Wazuh Dashboard
 
-1. 
+1. In order to access the Wazuh Dashboard, we first need to get on a machine that has access to a web browser and the internet. 
+
+2. Once we have done this, we access the wazuh dashboard through our wazuh-manager host at the address here: **https://wazuh-host-ip**.
+
+3. Once we have accessed our dashboard via the web GUI, we login using the username **admin** and the given password created during the installation process. 
+
+4. Once a successful login has been completed, you are now inside of the Wazuh Dashboard GUI and ready to add and monitor endpoints. 
 
 ## Creating a Wazuh Endpoint
+
+1. To add a Wazuh endpoint to the dashboard for monitoring, first we need to have access to the Wazuh Dashboard web GUI.
+
+2. Once we are on the web dashboard, we just select **Add a new Agent**. On this page, select the operating system of your endpoint and follow the rest of the instructions given to you on this page. Also ensure that your endpoint is connected to the internet before attempting to add it to the dashboard.
+
+3. Once the agent is installed and configured on the endpoint, it will now show up in the dashboard and be monitored by Wazuh.
 
