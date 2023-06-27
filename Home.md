@@ -2,7 +2,7 @@
 
 * [[Sprint 1]]
 
-* [[Wazuh Documentation]]
+* [[Wazuh Documentation]] & Configuration
 
 * [[SNORT Documentation]]
 
