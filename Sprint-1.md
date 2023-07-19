@@ -19,3 +19,7 @@
 ### Reflections
 
 * [[Week 2 Reflection]]
+
+### References
+
+* References Page: [[References]]
