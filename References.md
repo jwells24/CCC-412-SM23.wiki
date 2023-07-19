@@ -1,6 +1,5 @@
 # References
-* These references below are different articles and sources that I will be using to conduct research into my topic, XDR vs. EDR
-
+* These references below are different articles and sources that I will be using to conduct research into my topic.
 |     | Citations                                                                                                                                                                                                                         |
 |-----|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1.  | Cyber Insurance Update. (n.d.). Retrieved September 19, 2022, from http://www.faulkner.com.cobalt.champlain.edu/products/securitymgt/docs/cyberinsuranceupdate0622.htm                                                            |
