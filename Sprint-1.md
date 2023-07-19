@@ -18,6 +18,8 @@
 
 ### Sprint 1 Write-Ups & Documentation
 
+* Tasks Completed: [[Sprint 1 Tasks Write-Up]]
+
 * Wazuh Implementation: [[Wazuh Documentation]]
 
 * TheHive Documentation: [[TheHive Documentation]]
