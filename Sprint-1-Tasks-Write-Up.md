@@ -1,0 +1,9 @@
+# Tasks Completed
+
+* In this sprint, the focus was to set up the environment for our eventual penetration testing of Wazuh and TheHive. The first objective which I completed for this sprint was to create six virtual machines and connect them to the internet which would act as our testing ground for both of the EDR systems. This environment consists of one machine to host Wazuh, one machine to host TheHive, two CentOS7 endpoints, and two windows endpoints. These systems were successfully configured and connected to the internet and now await further configuration. 
+
+* The next tast to be completed for this sprint was the installation of both Wazuh and TheHive into their respective hosts. Both are being installed on standalone CentOS7 servers as their host. The documentation for the installation of both of these EDRs can be found on the main wiki page of this project, or on the Sprint 1 wiki page. Both Wazuh and TheHive were successfully installed and running on both of their host systems, and the next step is to now establish and connect endpoints for these EDRs to start gathering data. 
+
+# Progress Towards Outcomes
+
+* The final goal of this project is to do testing against both of theses EDRs to see how they stack up against each other and against threats to the network and respective systems. During this sprint, substantial progress was made towards finishing the environment where the eventual testing will take place. Once this environment is completed in the next sprint, we will be able to continue towards our final goal of testing. As of this stage, none of the outcomes of the project have changed. 
