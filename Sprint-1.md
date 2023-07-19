@@ -16,6 +16,12 @@
 
 * Link to Kanban Board: [here](https://github.com/users/jwells24/projects/3/views/1)
 
+### Sprint 1 Write-Ups & Documentation
+
+* Wazuh Implementation: [[Wazuh Documentation]]
+
+* TheHive Documentation: [[TheHive Documentation]]
+
 ### Reflections
 
 * [[Week 2 Reflection]]
