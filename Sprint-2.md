@@ -12,6 +12,12 @@
 
 * Work on creating a plan for penetration testing for the next sprint
 
+### Reflections
+
+* [[Week 3 Reflection]]
+
+* [[Week 4 Reflection]]
+
 ### Discrete Tasks
 
 * Link to Kanban Board: [here](https://github.com/users/jwells24/projects/3/views/1)
