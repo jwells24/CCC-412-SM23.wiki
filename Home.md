@@ -26,6 +26,8 @@
 
 * [[Week 8 Reflection]]
 
+* [[Week 9 Reflection]]
+
 ## Documentation
 
 * [[Wazuh Documentation]] & Configuration
