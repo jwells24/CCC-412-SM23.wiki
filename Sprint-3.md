@@ -24,6 +24,8 @@
 
 * [[Week 5 Reflection]]
 
+* [[Week 6 Reflection]]
+
 ### References
 
 * References Page: [[References]]
