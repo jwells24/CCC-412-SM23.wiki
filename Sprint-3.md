@@ -18,7 +18,7 @@
 
 ### Sprint 3 Write-Ups & Documentation
 
-* 
+* [[Sprint 3 Write-Up]]
 
 ### Reflections
 
