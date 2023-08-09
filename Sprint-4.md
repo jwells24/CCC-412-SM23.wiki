@@ -22,7 +22,11 @@
 
 ### Reflections
 
-* 
+* [[Week 7 Reflection]]
+
+* [[Week 8 Reflection]]
+
+* [[Week 9 Reflection]]
 
 ### References
 
