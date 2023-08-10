@@ -2,13 +2,13 @@
 
 ### Deliverable Statement
 
-* At this point in the project, both Wazuh and TheHive have both been implemented into our environment. Now, the objective for this sprint is to ensure that each of our two endpoints are connected as agents to their respective EDRs and that the EDRs are collecting events from said agents. Once our endpoints are connected, also in this sprint I will be further configuring TheHive and Wazuh to prepare them for the second phase of this project. My last objective in this sprint is to create a plan for penetration testing for the next sprint. 
+* At this point in the project, both Wazuh and TheHive have both been implemented into our environment. Now, the objective for this sprint is to ensure that Wazuh is connected to the endpoints and collecting information. For TheHive, our goal is to access TheHive dashboard in our docker implementation and begin to create our organization and administrative user for creating cases.
 
 ### Sprint Objectives
 
-* Connect two endpoints to Wazuh and Connect two endpoints to TheHive so events can start being monitored on each endpoint
+* Connect two endpoints to Wazuh so events can start being monitored on each endpoint
 
-* Configure Wazuh and TheHive to be receiving events from endpoints and performing tasks such as file integrity monitoring.
+* Access TheHive dashboard and create an organization and administrative user for tracking cases
 
 * Work on creating a plan for penetration testing for the next sprint
 
