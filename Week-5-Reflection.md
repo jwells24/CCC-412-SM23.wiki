@@ -2,9 +2,7 @@
 
 ### Summary of Accomplishments
 
-* Added Endpoints to TheHive for testing
-
-* Began to prepare TheHive for testing, such as file integrity monitoring and login authorizations
+* Downloaded and prepared Kali Linux VM
 
 * Ensured that Wazuh is ready for testing and gathering data from endpoints
 
