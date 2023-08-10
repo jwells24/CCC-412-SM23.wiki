@@ -1,7 +1,7 @@
 # Tasks Completed
 
-*  
+*  The first tasks that I focused on completing was adding two endpoints to Wazuh for collecting information, specifically one linux endpoint and one windows endpoint. Once this was achieved, both endpoints could be seen in the Wazuh dashboard showing as connected and starting to send information to Wazuh for collection. My next task was to begin accessing TheHive dashboard from our docker image on Ubuntu Desktop 20.04. Once inside TheHive dashboard, I created an organization and an administrative user to access and use in our test scenario. This version of TheHive will be used to track cases and act as an incident tracking system for our environment. 
 
 # Progress Towards Outcomes
 
-*  
+*  Wazuh is a step closer to being ready to test upon with the addition of endpoints and information being sent for alerts. With the additional configuration of Wazuh in the next sprint, Wazuh will be ready for sprint 4 testing. TheHive was not initially what I thought it would be, as I discovered in this sprint, however I have found a way to incorporate it into the final vision which will work for us. By finally being able to access TheHive, which we accomplished this sprint, I was able to understand how to use it fully as well as begin to prepare it for our final test situation. 
