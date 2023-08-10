@@ -1,3 +1,3 @@
-# Site Navigation
+# Quick Navigation
 
 * [[Sprint 1]]
