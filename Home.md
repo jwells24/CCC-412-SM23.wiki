@@ -34,6 +34,6 @@
 
 * [[TheHive Documentation]]
 
-* [[Testing Plan]]
+* [[Testing Plan Final]]
 
 * [[References]]
