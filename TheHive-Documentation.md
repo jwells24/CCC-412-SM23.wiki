@@ -1,5 +1,3 @@
 # TheHive Documentation
 
-* [[Setup - TheHive]]
-
-* [[Implementation - TheHive]]
+* [[Setup & Implementation - TheHive]]
