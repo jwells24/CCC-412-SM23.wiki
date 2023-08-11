@@ -16,9 +16,9 @@
 
 1. The user from our previous activity, known as hacker, has now gained access to our linux box. From here, the hacker decides to modify /var/ossec/etc/ossec.conf, the location of our Wazuh agent. Wazuh will be successful if it detects that there was a modification to this file.
 
-## Simulation Part 3 - File Integrity in Windows
+## Simulation Part 3 - OSSEC in Windows
 
-* The goal for this part of the simulation is to show that file integrity features for Wazuh work in Windows as well. 
+* The final goal for the last part of this simulation was to observe how Wazuh detects changes to the OSSEC state on a windows box.
 
-1. A known user on our box has gone rogue and also decides to edit the ossec.conf file located on our windows box. If Wazuh detects that a file has been changed, then the test is successful. 
+1. A user named hacker has already gained access to our windows box and attempts to disable OSSEC, which aids the Wazuh client. Wazuh will be successful if it reports that OSSEC was disabled.
 
