@@ -1,6 +1,6 @@
 # Tasks Completed
 
-* In Sprint three, our main tasks were to complete the testing plan as well as ensure the environment is ready for testing, both of which were accomplished in sprint 3. For the testing plan, three different segments were created to test three different elements of Wazuh. In accordance with these three parts, TheHive will be used to create cases for each of these three issues to track them in our simulated company. As for our environment, file integrity monitoring was configured with Wazuh to be used in testing. Also, Kali Linux, which will act as the threat actor in our simulation, was connected to the internet and also set up for testing. 
+* In Sprint three, our main tasks were to complete the testing plan as well as ensure the environment is ready for testing, both of which were accomplished in sprint 3. For the testing plan, three different segments were created to test three different elements of Wazuh. In accordance with these three parts, TheHive will be used to create cases for each of these three issues to track them in our simulated company. As for our environment, file integrity monitoring was configured with Wazuh to be used in testing. Also, CentOS7, which will act as the threat actor in our simulation, was connected to the internet and also set up for testing. 
 
 # Progress Towards Outcomes
 
