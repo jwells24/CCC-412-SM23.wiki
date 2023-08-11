@@ -18,5 +18,5 @@ apt-get install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 ```
 docker run --rm -p 9000:9000 strangebee/thehive:latest
 ```
-3. Access TheHive by entering a web browser, and then navigating to http://**YOUR_IP**:9000
+3. Access TheHive by entering a web browser, and then navigating to http://**YOUR_IP**:9000. Default username and password are: admin@thehive.local/secret.
 ## Creating an Organization and Administrative User
