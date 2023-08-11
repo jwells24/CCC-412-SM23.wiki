@@ -2,7 +2,7 @@
 
 ### Deliverable Statement
 
-* The objective for sprint 3 of my project is to create a plan for testing each of my EDRs, as well as implementing a Kali Linux VM into the environment which will be used to conduct some of our testing. Once a plan is in place for penetration testing, adjustments will be made to the environment to set up different tests such as creating a web server to test on, etc. 
+* The objective for sprint 3 of my project is to create a plan for testing some of Wazuh's capabilities as well as working out how to incorporate TheHive into the final simulation and testing as well. Once a plan is created and in place, another objective for this sprint is to make sure Wazuh is ready for the testing as well as TheHive. This will be done by further configuring Wazuh as well as creating an organization and user for TheHive. Lastly in this sprint, our final objective is to also make sure Kali Linux is ready for the test. 
 
 ### Sprint Objectives
 
