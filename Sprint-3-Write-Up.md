@@ -1,7 +1,7 @@
 # Tasks Completed
 
-* 
+* In Sprint three, our main tasks were to complete the testing plan as well as ensure the environment is ready for testing, both of which were accomplished in sprint 3. For the testing plan, three different segments were created to test three different elements of Wazuh. In accordance with these three parts, TheHive will be used to create cases for each of these three issues to track them in our simulated company. As for our environment, file integrity monitoring was configured with Wazuh to be used in testing. Also, Kali Linux, which will act as the threat actor in our simulation, was connected to the internet and also set up for testing. 
 
 # Progress Towards Outcomes
 
-*  
+*  The progress in this sprint marks the final steps necessary before the simulation phase of this project. In order to complete the final goal of my project, which was to test against and simulate some minor threats against Wazuh, we needed a testing plan and a complete test environment. With the completion of sprint three, we have successfully created both a testing plan and a test environment with Wazuh and TheHive. TheHive has taken the backseat as more of team communication tool for the threats, but is still a key component in a workplace environment nonetheless. With the completion of sprint 3, the project is ready and prepared to move on to sprint 4. 
