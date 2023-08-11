@@ -2,7 +2,7 @@
 
 ### Summary of Accomplishments
 
-* Downloaded and prepared Kali Linux VM
+* Downloaded and prepared CentOS7 bad actor VM
 
 * Ensured that Wazuh is ready for testing and gathering data from endpoints
 
