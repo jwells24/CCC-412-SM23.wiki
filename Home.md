@@ -8,13 +8,14 @@
 
 ## Sprints
 
-* [[Sprint 1]]
 
-* [[Sprint 2]]
+* **Environment Creation and Implementation** - [[Sprint 1]]
 
-* [[Sprint 3]]
+* **Getting Wazuh and TheHive Online** - [[Sprint 2]]
 
-* [[Sprint 4]]
+* **Further Configuration and Testing Plan** - [[Sprint 3]]
+
+* **Final Simulation & Conclusions** - [[Sprint 4]]
 
 ## Reflections
 
