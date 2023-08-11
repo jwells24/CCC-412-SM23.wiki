@@ -2,15 +2,15 @@
 
 ### Deliverable Statement
 
-*  The main objective of the final sprint in our project is to conduct the penetration testing of our environment and document our results, including how each EDR reacts to each of the tests. Once the tests have been conducted, analysis and results will be documented in a final write up for the project, the final analysis and conclusions being the final objective for this final sprint. 
+*  The main objective of the final sprint in our project is to conduct the testing of our environment and document our results, including how Wazuh responds to the tests and how TheHive is utilized. Once the tests have been conducted, analysis and results will be documented in a final write up for the project, the final analysis and conclusions being the final objective for this final sprint. 
 
 ### Sprint Objectives
 
-*  Follow the testing plan and conduct the penetration tests on Wazuh and TheHive
+*  Follow the testing plan and conduct the testing on our environment
 
 * Record and document the results of the testing
 
-* Create a final write-up of results, analysis, and conclusions of both the project as a whole and the penetration testing.
+* Create a final write-up of results, analysis, and conclusions of the project as a whole.
 
 ### Discrete Tasks
 
