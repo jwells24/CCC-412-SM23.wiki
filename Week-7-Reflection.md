@@ -6,7 +6,7 @@
 
 * Further worked on the testing plan and configuring Wazuh for the Final test
 
-* Connected Kali VM to the internet and created user for sprint 4 testing
+* Connected CentOS7 bad actor to the internet and created user for sprint 4 testing
 
 ### Issues Encountered
 
