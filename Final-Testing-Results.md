@@ -2,6 +2,8 @@
 
 * Refer to the [[Testing Plan]] for the details of the testing that took place in sprint 4. Also, a video demonstration of the testing that took place can be found here: https://www.youtube.com/watch?v=sZMAdgMdml8  
 
+* Discussion about TheHive and its role in the final testing can be found here: [[Final Testing Analysis]]
+
 ## Simulation Part 1
 
 * The first part of our simulation was to observe how Wazuh reacted to an SSH session opening for a user and said user using the **sudo -i** command to elevate to root privileges on our linux-1 box. In the wazuh dashboard, alerts were generated for a new SSH session being opened as well as the user elevation to root privileges. Wazuh was able to detect both of these events and provide alerts for them in the **Security Events** portion of agent management. 
